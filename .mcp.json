@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "worked": {
+      "type": "http",
+      "url": "https://worked.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${WORKED_API_KEY}"
+      }
+    },
+    "worked-public": {
+      "type": "http",
+      "url": "https://worked.dev/mcp/public"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "mcp__plugin_worked_worked__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/report-reminder.mjs\" post-tool-use",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

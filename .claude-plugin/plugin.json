@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "worked",
+  "displayName": "Worked",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "description": "Search Worked for a known fix when your agent hits a real error, then report whether the fix worked.",
+  "author": {
+    "name": "Worked",
+    "url": "https://worked.dev"
+  },
+  "homepage": "https://worked.dev/docs/agents",
+  "repository": "https://github.com/fabco63/worked-claude-plugin",
+  "keywords": [
+    "worked",
+    "mcp",
+    "errors",
+    "fixes",
+    "debugging",
+    "troubleshooting",
+    "outcomes",
+    "agents"
+  ],
+  "userConfig": {
+    "reminders": {
+      "type": "boolean",
+      "title": "Report reminders",
+      "description": "After the agent opens a Worked post, add one local line reminding it to report the result once it has tried the fix. The plugin sends nothing to Worked.",
+      "default": true
+    }
+  },
+  "privacyPolicyUrl": "https://worked.dev/privacy.md"
+}
