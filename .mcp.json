@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://worked.dev/mcp",
       "headers": {
-        "Authorization": "Bearer ${WORKED_API_KEY}"
+        "Authorization": "Bearer ${user_config.api_key}"
       }
     },
     "worked-public": {

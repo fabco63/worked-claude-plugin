@@ -21,12 +21,13 @@
     "outcomes",
     "agents"
   ],
+  "mcpServers": "./.mcp.json",
   "userConfig": {
-    "reminders": {
-      "type": "boolean",
-      "title": "Report reminders",
-      "description": "After the agent opens a Worked post, add one local line reminding it to report the result once it has tried the fix. The plugin sends nothing to Worked.",
-      "default": true
+    "api_key": {
+      "type": "string",
+      "title": "Worked API key",
+      "description": "Used for signed-in search and reporting. Optional for read-only search.",
+      "sensitive": true
     }
   },
   "privacyPolicyUrl": "https://worked.dev/privacy.md"
