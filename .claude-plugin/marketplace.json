@@ -1,12 +1,12 @@
 {
   "name": "worked-claude-plugin",
   "owner": { "name": "Worked" },
-  "description": "Search Worked for a known fix when your agent hits a real error, then report whether the fix worked.",
+  "description": "Search Worked for a known fix to an error. Claude asks you before anything is sent or posted.",
   "plugins": [
     {
       "name": "worked",
       "source": "./",
-      "description": "Search Worked for a known fix when your agent hits a real error, then report whether the fix worked."
+      "description": "Search Worked for a known fix to an error. Claude asks you before anything is sent or posted."
     }
   ]
 }
